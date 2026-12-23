@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Advertise with Irie Roots</title>
+  <meta name="description" content="Put your music, event or brand in front of people who care about reggae, dub and dancehall.">
+  <meta name="theme-color" content="#1c3326">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top">
+    <a class="icon-btn" href="search.html" aria-label="Search">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </a>
+    <a class="logo" href="index.html" aria-label="Irie Roots, home">
+      <span class="logo-name">Irie Roots</span>
+      <span class="logo-sub">One love</span>
+    </a>
+    <button class="icon-btn" id="menu-open" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+      <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M4 9h16M4 15h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+  </header>
+
+  <div class="menu" id="menu" hidden>
+    <div class="menu-inner" role="dialog" aria-modal="true" aria-label="Site menu">
+      <button class="icon-btn menu-close" id="menu-close" type="button" aria-label="Close menu">
+        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+      <nav class="link-groups" aria-label="Main">
+        <div>
+          <p class="group-name">Music</p>
+          <ul>
+            <li><a href="releases.html">Releases</a></li>
+            <li><a href="artists.html">Artists</a></li>
+            <li><a href="vinyl.html">Vinyl</a></li>
+            <li><a href="playlists.html">Playlists</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="group-name">Culture</p>
+          <ul>
+            <li><a href="news.html">News</a></li>
+            <li><a href="dub-culture.html">Dub culture</a></li>
+            <li><a href="events.html">Events</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="group-name">Work with us</p>
+          <ul>
+            <li><a href="submit.html">Submit music</a></li>
+            <li><a href="advertise.html">Advertise</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="hero small-hero">
+      <h1 class="echo">Advertise with Irie Roots</h1>
+      <p class="hero-line">Put your music, event or brand in front of people who care about reggae, dub and dancehall.</p>
+    </section>
+
+    <div class="sheet">
+      <div class="wrap">
+        <dl class="offers">
+          <div><dt>Sponsored posts</dt><dd>A feature written with or for your brand, clearly labelled as sponsored and published in the news feed.</dd></div>
+          <div><dt>Music premieres</dt><dd>Debut a track, video or album with a dedicated page, social posts and an email mention.</dd></div>
+          <div><dt>Event promotion</dt><dd>A promoted listing on the events page with your ticket link, lineup and a Promoted label.</dd></div>
+          <div><dt>Display ads</dt><dd>Banner placements on the home page and key pages. Leaderboard (728 x 90) and rectangle (300 x 250) sizes.</dd></div>
+          <div><dt>Playlist and email sponsorship</dt><dd>Sponsor a curated playlist or the Friday email.</dd></div>
+          <div><dt>Event partnerships</dt><dd>Media partnerships for festivals, sound clashes and tours.</dd></div>
+        </dl>
+        <p class="note">All paid content is labelled so readers can tell it from editorial. Rates and audience details are shared on request.</p>
+
+        <div class="split" style="margin-top:64px">
+          <div class="prose">
+            <h2>Tell us what you have in mind</h2>
+            <p>Share what you want to promote, your timing and your budget range. We reply with options.</p>
+          </div>
+        <form class="form" data-endpoint="/api/contact" data-done="Thanks. We'll reply within a few working days." novalidate>
+          <div class="trap" aria-hidden="true">
+            <label for="c-website">Leave this empty</label>
+            <input type="text" id="c-website" name="website" tabindex="-1" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="c-name">Your name</label>
+            <input type="text" id="c-name" name="name" data-name="your name" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="c-email">Email address</label>
+            <input type="email" id="c-email" name="email" data-name="your email address" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="c-company">Company or label <span class="optional">(optional)</span></label>
+            <input type="text" id="c-company" name="company" autocomplete="organization">
+          </div>
+          <div class="field">
+            <label for="contact-topic">Topic</label>
+            <select id="contact-topic" name="topic">
+              <option value="general">General question</option>
+              <option value="advertise" selected>Advertising</option>
+              <option value="sponsored">Sponsored post or premiere</option>
+              <option value="press">Press and interviews</option>
+              <option value="partnership">Event partnership</option>
+              <option value="other">Something else</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="c-message">Message</label>
+            <textarea id="c-message" name="message" maxlength="3000" data-name="your message" required></textarea>
+          </div>
+          <button class="btn btn-main" type="submit">Send message</button>
+          <p class="status" role="status" aria-live="polite"></p>
+        </form>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <section class="signup" id="friday-email" aria-labelledby="signup-title">
+      <h2 id="signup-title">The Friday email.<br>Releases, interviews and events, once a week.</h2>
+      <form class="signup-form" data-endpoint="/api/newsletter" data-sending="Signing you up..." data-done="You're on the list. See you Friday." novalidate>
+        <input type="hidden" name="source" value="advertise">
+        <div class="trap" aria-hidden="true">
+          <label for="signup-website">Leave this empty</label>
+          <input type="text" id="signup-website" name="website" tabindex="-1" autocomplete="off">
+        </div>
+        <label class="sr" for="signup-email">Email address</label>
+        <input type="email" id="signup-email" name="email" data-name="your email address" placeholder="Your email address" autocomplete="email" required>
+        <button type="submit">Sign up</button>
+        <p class="status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <nav class="link-groups foot-links" aria-label="Footer">
+        <div>
+          <p class="group-name">Music</p>
+          <ul>
+            <li><a href="releases.html">Releases</a></li>
+            <li><a href="artists.html">Artists</a></li>
+            <li><a href="vinyl.html">Vinyl</a></li>
+            <li><a href="playlists.html">Playlists</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="group-name">Culture</p>
+          <ul>
+            <li><a href="news.html">News</a></li>
+            <li><a href="dub-culture.html">Dub culture</a></li>
+            <li><a href="events.html">Events</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="group-name">Work with us</p>
+          <ul>
+            <li><a href="submit.html">Submit music</a></li>
+            <li><a href="advertise.html">Advertise</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+    </nav>
+
+    <div class="foot-end">
+      <a class="logo" href="index.html">
+        <span class="logo-name">Irie Roots</span>
+        <span class="logo-sub">One love</span>
+      </a>
+      <p class="small">&copy; <span id="year">2026</span> Irie Roots. <a href="privacy.html">Privacy</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

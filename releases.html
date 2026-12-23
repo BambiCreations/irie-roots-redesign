@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Latest releases | Irie Roots</title>
+  <meta name="description" content="New singles, EPs, albums, mixtapes and riddims from across the reggae world.">
+  <meta name="theme-color" content="#1c3326">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top">
+    <a class="icon-btn" href="search.html" aria-label="Search">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </a>
+    <a class="logo" href="index.html" aria-label="Irie Roots, home">
+      <span class="logo-name">Irie Roots</span>
+      <span class="logo-sub">One love</span>
+    </a>
+    <button class="icon-btn" id="menu-open" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+      <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M4 9h16M4 15h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+  </header>
+
+  <div class="menu" id="menu" hidden>
+    <div class="menu-inner" role="dialog" aria-modal="true" aria-label="Site menu">
+      <button class="icon-btn menu-close" id="menu-close" type="button" aria-label="Close menu">
+        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+      <nav class="link-groups" aria-label="Main">
+        <div>
+          <p class="group-name">Music</p>
+          <ul>
+            <li><a href="releases.html">Releases</a></li>
+            <li><a href="artists.html">Artists</a></li>
+            <li><a href="vinyl.html">Vinyl</a></li>
+            <li><a href="playlists.html">Playlists</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="group-name">Culture</p>
+          <ul>
+            <li><a href="news.html">News</a></li>
+            <li><a href="dub-culture.html">Dub culture</a></li>
+            <li><a href="events.html">Events</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="group-name">Work with us</p>
+          <ul>
+            <li><a href="submit.html">Submit music</a></li>
+            <li><a href="advertise.html">Advertise</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="hero small-hero">
+      <h1 class="echo">Latest releases</h1>
+      <p class="hero-line">New singles, EPs, albums, mixtapes and riddims from across the reggae world.</p>
+    </section>
+
+    <div class="sheet">
+      <div class="empty">
+        <p class="big">No releases have been published yet.</p>
+        <p>The first ones land here soon. Got a release coming out? Send it in, and it could be one of them.</p>
+        <div class="actions">
+          <a class="btn btn-main" href="submit.html">Send us your release</a>
+          <a class="btn btn-line" href="#friday-email">Get the Friday email</a>
+        </div>
+        <p class="covers"><span>Roots</span><span>Dub</span><span>Dancehall</span><span>Conscious</span></p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <section class="signup" id="friday-email" aria-labelledby="signup-title">
+      <h2 id="signup-title">The Friday email.<br>Releases, interviews and events, once a week.</h2>
+      <form class="signup-form" data-endpoint="/api/newsletter" data-sending="Signing you up..." data-done="You're on the list. See you Friday." novalidate>
+        <input type="hidden" name="source" value="releases">
+        <div class="trap" aria-hidden="true">
+          <label for="signup-website">Leave this empty</label>
+          <input type="text" id="signup-website" name="website" tabindex="-1" autocomplete="off">
+        </div>
+        <label class="sr" for="signup-email">Email address</label>
+        <input type="email" id="signup-email" name="email" data-name="your email address" placeholder="Your email address" autocomplete="email" required>
+        <button type="submit">Sign up</button>
+        <p class="status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <nav class="link-groups foot-links" aria-label="Footer">
+        <div>
+          <p class="group-name">Music</p>
+          <ul>
+            <li><a href="releases.html">Releases</a></li>
+            <li><a href="artists.html">Artists</a></li>
+            <li><a href="vinyl.html">Vinyl</a></li>
+            <li><a href="playlists.html">Playlists</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="group-name">Culture</p>
+          <ul>
+            <li><a href="news.html">News</a></li>
+            <li><a href="dub-culture.html">Dub culture</a></li>
+            <li><a href="events.html">Events</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="group-name">Work with us</p>
+          <ul>
+            <li><a href="submit.html">Submit music</a></li>
+            <li><a href="advertise.html">Advertise</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+    </nav>
+
+    <div class="foot-end">
+      <a class="logo" href="index.html">
+        <span class="logo-name">Irie Roots</span>
+        <span class="logo-sub">One love</span>
+      </a>
+      <p class="small">&copy; <span id="year">2026</span> Irie Roots. <a href="privacy.html">Privacy</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

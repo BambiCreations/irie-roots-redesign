@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Submit your music | Irie Roots</title>
+  <meta name="description" content="Independent artists, producers, selectors and labels are all welcome.">
+  <meta name="theme-color" content="#1c3326">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top">
+    <a class="icon-btn" href="search.html" aria-label="Search">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </a>
+    <a class="logo" href="index.html" aria-label="Irie Roots, home">
+      <span class="logo-name">Irie Roots</span>
+      <span class="logo-sub">One love</span>
+    </a>
+    <button class="icon-btn" id="menu-open" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+      <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M4 9h16M4 15h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+  </header>
+
+  <div class="menu" id="menu" hidden>
+    <div class="menu-inner" role="dialog" aria-modal="true" aria-label="Site menu">
+      <button class="icon-btn menu-close" id="menu-close" type="button" aria-label="Close menu">
+        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+      <nav class="link-groups" aria-label="Main">
+        <div>
+          <p class="group-name">Music</p>
+          <ul>
+            <li><a href="releases.html">Releases</a></li>
+            <li><a href="artists.html">Artists</a></li>
+            <li><a href="vinyl.html">Vinyl</a></li>
+            <li><a href="playlists.html">Playlists</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="group-name">Culture</p>
+          <ul>
+            <li><a href="news.html">News</a></li>
+            <li><a href="dub-culture.html">Dub culture</a></li>
+            <li><a href="events.html">Events</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="group-name">Work with us</p>
+          <ul>
+            <li><a href="submit.html">Submit music</a></li>
+            <li><a href="advertise.html">Advertise</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="hero small-hero">
+      <h1 class="echo">Submit your music</h1>
+      <p class="hero-line">Independent artists, producers, selectors and labels are all welcome.</p>
+    </section>
+
+    <div class="sheet">
+      <div class="wrap split">
+        <div class="prose">
+          <h2>What we are looking for</h2>
+          <ul>
+            <li>Roots reggae and conscious music</li>
+            <li>Dub and sound system music</li>
+            <li>Dancehall and ragga</li>
+            <li>Mixtapes, riddims and selector mixes</li>
+          </ul>
+          <h2>What happens next</h2>
+          <p>We listen to every submission. If your music fits, we may feature it in a profile, interview, premiere or playlist. We cannot promise coverage, and we do not charge to review music.</p>
+          <p class="note">Paid placements, such as sponsored posts and premieres, are separate and always labelled. <a href="advertise.html">See how to advertise</a>.</p>
+        </div>
+
+        <form class="form" data-endpoint="/api/submit-music" data-done="Thanks. We'll listen and reply within 7 to 14 business days." novalidate>
+          <div class="trap" aria-hidden="true">
+            <label for="s-website">Leave this empty</label>
+            <input type="text" id="s-website" name="website" tabindex="-1" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="s-artist">Artist or band name</label>
+            <input type="text" id="s-artist" name="artistName" data-name="your artist or band name" required>
+          </div>
+          <div class="field">
+            <label for="s-email">Email address</label>
+            <input type="email" id="s-email" name="email" data-name="your email address" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="s-genre">Genre</label>
+            <select id="s-genre" name="genre">
+              <option value="">Choose a genre</option>
+              <option value="roots">Roots reggae</option>
+              <option value="dub">Dub</option>
+              <option value="dancehall">Dancehall</option>
+              <option value="conscious">Conscious music</option>
+              <option value="ragga">Ragga</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="s-link">Link to your music</label>
+            <input type="url" id="s-link" name="musicLink" data-name="the link to your music" placeholder="https://" aria-describedby="s-link-hint" required>
+            <p class="hint" id="s-link-hint">SoundCloud, Spotify, Bandcamp or YouTube. Make sure it is public.</p>
+          </div>
+          <div class="field">
+            <label for="s-message">About your music <span class="optional">(optional)</span></label>
+            <textarea id="s-message" name="message" maxlength="2000" aria-describedby="s-message-hint"></textarea>
+            <p class="hint" id="s-message-hint">Your bio, influences and what makes your sound yours.</p>
+          </div>
+          <button class="btn btn-main" type="submit">Send for review</button>
+          <p class="status" role="status" aria-live="polite"></p>
+          <p class="hint">We read every submission and reply within 7 to 14 business days. Sending music does not guarantee coverage.</p>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <section class="signup" id="friday-email" aria-labelledby="signup-title">
+      <h2 id="signup-title">The Friday email.<br>Releases, interviews and events, once a week.</h2>
+      <form class="signup-form" data-endpoint="/api/newsletter" data-sending="Signing you up..." data-done="You're on the list. See you Friday." novalidate>
+        <input type="hidden" name="source" value="submit">
+        <div class="trap" aria-hidden="true">
+          <label for="signup-website">Leave this empty</label>
+          <input type="text" id="signup-website" name="website" tabindex="-1" autocomplete="off">
+        </div>
+        <label class="sr" for="signup-email">Email address</label>
+        <input type="email" id="signup-email" name="email" data-name="your email address" placeholder="Your email address" autocomplete="email" required>
+        <button type="submit">Sign up</button>
+        <p class="status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <nav class="link-groups foot-links" aria-label="Footer">
+        <div>
+          <p class="group-name">Music</p>
+          <ul>
+            <li><a href="releases.html">Releases</a></li>
+            <li><a href="artists.html">Artists</a></li>
+            <li><a href="vinyl.html">Vinyl</a></li>
+            <li><a href="playlists.html">Playlists</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="group-name">Culture</p>
+          <ul>
+            <li><a href="news.html">News</a></li>
+            <li><a href="dub-culture.html">Dub culture</a></li>
+            <li><a href="events.html">Events</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="group-name">Work with us</p>
+          <ul>
+            <li><a href="submit.html">Submit music</a></li>
+            <li><a href="advertise.html">Advertise</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+    </nav>
+
+    <div class="foot-end">
+      <a class="logo" href="index.html">
+        <span class="logo-name">Irie Roots</span>
+        <span class="logo-sub">One love</span>
+      </a>
+      <p class="small">&copy; <span id="year">2026</span> Irie Roots. <a href="privacy.html">Privacy</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
